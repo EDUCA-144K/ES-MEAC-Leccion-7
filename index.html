@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 7 - El Pan y el Agua de Vida | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      font-size: 16px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none;
+      padding: 15px;
+      background-color: #ffffff;
+      border: 2px solid #2980b9;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+    .color-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Lección 7: El Pan y el Agua de Vida - Guía Interactiva MEAC</h1>
+
+  <div class="versiculo">
+    “Y el Señor dijo a Moisés: ‘¿Hasta cuándo se negarán a guardar mis mandamientos y mis leyes? Miren que el Señor les dio el sábado. Por eso en el sexto día les da pan para dos días. Quédese, pues, cada uno en su estancia, y nadie salga de su lugar en el séptimo día’. Así, el pueblo reposó el séptimo día”<br>
+    <strong>Éxodo 16:28-30</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu caminar con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">📍 Pregunta de conexión</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🎲 Dinámica de elección</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos bíblicos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">🔍 Análisis grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✍️ Oración guiada</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📣 Desafío misionero</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">🎯 Actividad "Cadena de Gratitud"</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <!-- Contenidos desplegables -->
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Qué aprendiste sobre ti mismo en los momentos en que sentiste hambre o sed emocional o espiritual?</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica de elección:</strong> Menciona tres cosas que te dan seguridad física y tres que te dan seguridad espiritual. Reflexiona: ¿cuáles dependen solo de Dios?</p>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+  <p>
+    Éxodo 15:22-27 – Dios endulza las aguas amargas<br>
+    Éxodo 16 – Dios envía maná del cielo<br>
+    Éxodo 17:1-7 – Dios da agua de la roca<br>
+    Juan 6:31-35 – Jesús es el pan de vida<br>
+    1 Corintios 10:4 – Cristo es la roca espiritual<br>
+  </p>
+  <p>Reflexiona cómo Dios cuida a su pueblo tanto física como espiritualmente.</p>
+</div>
+
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Qué representa el maná en tu vida?</li>
+      <li>¿De qué manera has experimentado a Cristo como “agua viva” en los momentos de sequedad espiritual?</li>
+      <li>¿Qué relación hay entre la obediencia al sábado y la provisión divina?</li>
+    </ul>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué lección de dependencia estás aprendiendo hoy en tu vida? ¿Has visto a Dios darte “pan y agua” cuando no había solución humana?</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración guiada:</strong> “Señor, tú eres el pan y el agua que sostiene mi alma. Hoy descanso en tu provisión”. Invita a escribir su propia versión personal.</p>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío misionero:</strong> Identifica a alguien en necesidad espiritual y ofrécele una promesa bíblica como pan y agua de vida. Puedes usar Juan 6:35 o Salmo 23:1.</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Cadena de gratitud:</strong> Inicia una ronda donde cada persona diga: “Gracias, Señor, porque me diste...” y completa con algo concreto (pan, protección, sabiduría, fe...).</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
